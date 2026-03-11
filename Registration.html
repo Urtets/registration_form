@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Casper English Class</title>
+    <link rel="stylesheet" href="registerstyles.css">
+</head>
+<body>
+    <h1>Регистрация <img src="F:\Программирование\MyApp\Front\Pictures\Logo1 (2).png" id="Logo1"></h1>
+    <p>Пожалуйста, зарегистрируйтесь, чтобы получить доступ к своему кабинету</p>
+    <form method="post" action='F:\Программирование\MyApp\Front\RegistrationForm\Registration.html'>
+    <fieldset>
+        <label for="first-name">Введите имя: <input id="first-name" type="text" name="enter-first-name" required></input> </label>
+        <label for="last-name">Введите фамилию: <input id="last-name" type="text" name="enter-second-name" required></input> </label>
+        <label for="email">Введите Email: <input id="email" type="email" name="enter-email" required></input> </label>
+        <label for="password">Создайте пароль: <input id="password" type="password" pattern="[a-z0-5]{4,}" name="enter-password" required></input> </label>
+    </fieldset>
+    <fieldset>
+        <legend>Выберите тип кабинета. Обязательно!</legend>
+        <label for="personal-account"><input type="radio" name="account-type" id="personal-account" class="inline" checked /> Ученик</label>
+        <label for="business-account"><input type="radio" name="account-type" id="business-account" class="inline" /> Учитель</label>
+    </fieldset>
+    <fieldset>
+        <label for="profile-picture">Загрузите фотографию профиля: <input id="profile-picture" type="file" name="enter-profile-picture"></label>
+        <label for="age">Введите свой возраст (лет): <input id="age" type="number" min="13" max="120" name="enter-age"></label>
+        <label for="referrer">Как вы о нас узнали?
+            <select id="referrer" name="select-option">
+                <option value="">(Выберите вариант)</option>
+                <option value="1">Из соц. сетей</option>
+                <option value="2">По рекомендации</option>
+                <option value="3">Через поисковик</option>
+                <option value="4">Другое</option>
+            </select>
+        </label>
+        <label for="bio">Информация о вас: <textarea id="bio" rows="3" cols="30" placeholder="Я люблю загорать на пляже..." name="enter-text"></textarea></label>
+    </fieldset>
+    <label for="terms-and-conditions"><input type="checkbox" id="terms-and-conditions" name="accept-terms-and-conditions" class="inline" required>Я принимаю <a href="https://www.freecodecamp.org/news/terms-of-service/">условия пользовательского соглашения</a></label>
+    <input type="submit" value="подтвердить" />
+</form>
+</body>
+</html>
